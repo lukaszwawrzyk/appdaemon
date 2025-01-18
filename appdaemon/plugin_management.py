@@ -417,6 +417,7 @@ class Plugins:
                             "Timeout refreshing %s state - retrying in %s seconds",
                             plugin,
                             self.plugins[name]["refresh_delay"],
+                            exc_info=True
                         )
                     finally:
                         self.last_plugin_state[plugin] = datetime.datetime.now()
